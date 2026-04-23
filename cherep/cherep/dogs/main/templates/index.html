@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Главная{% endblock title %}
+{% block content %}
+    <ul>
+        {%for d in dogs %}
+             <li><a href="/dog/{{d.id}}">{{d.name}}</a></li>
+        {% endfor %}
+    </ul>  
+{% endblock content %}

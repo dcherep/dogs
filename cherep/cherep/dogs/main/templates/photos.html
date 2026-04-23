@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Фотографии{% endblock title %}
+{% block content %}
+    <h1>Фотографии</h1>
+    {% for dog in dogs %}
+        <div>
+            <h3>Кличка: {{ dog.name }}</h3>
+            <img src="{{ dog.photo.url }}" alt="{{ dog.name }}" width="300">
+        </div>
+        <hr>
+    {% endfor %}
+
+{% endblock content %}

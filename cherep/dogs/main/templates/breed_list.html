@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Список пород{% endblock title %}
+{% block content %}
+    <h1>Список пород</h1>
+    <ul>
+        {%for b in breeds %}
+            <li><a href="/editbreedform/{{b.id}}">{{b.title}}</a></li>
+        {% endfor %}
+    </ul>  
+    
+{% endblock content %}
